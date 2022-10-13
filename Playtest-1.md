@@ -1,0 +1,2 @@
+Mention that you playtested your first draft of your greybox and had the players fill out a survey. Then include an image or two of a visualization of some survey highlights.  
+Include a brief summary of some key takeaways (things you need to fix) and your plans to address them. 
