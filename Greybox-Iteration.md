@@ -1,4 +1,5 @@
-After playtesting "Hell Manor," some changes needed to happen. The basement needed some attention. I added a second staircase for more movement options and made the lava into more structured zones. 
+After playtesting "Hell Manor," some changes needed to happen. The basement needed some attention. I added a second staircase for more movement options and made the lava into more structured zones.  
+I also added more stylized pillars and archways and added all interactive elements into the level.
 
 ### Basement Before  
 ![image](https://user-images.githubusercontent.com/92752125/196535737-778a0bb9-d6ba-49ef-8d6b-ce8783bb293f.png)  
