@@ -1,2 +1,10 @@
-Mention that you playtested your first draft of your greybox and had the players fill out a survey. Then include an image or two of a visualization of some survey highlights.  
-Include a brief summary of some key takeaways (things you need to fix) and your plans to address them. 
+Players playtested the first iteration of the greybox of "Hell Manor" and filled out a survey.  
+Here are some highlights from that:
+
+![Screenshot 2022-10-18 150216](https://user-images.githubusercontent.com/92752125/196533639-b9b4436a-eb56-448a-ad86-e712dbdbf97e.png)
+The basement of the manor was very plain and honestly kind of a dead end. To fix this, I added more structured lava zones and a second staircase to connect the area to another section of the map.  
+
+![Screenshot 2022-10-18 150549](https://user-images.githubusercontent.com/92752125/196533849-8fd23003-18c3-4c6f-bdc4-b9770beeee4e.png)
+The pickups were not positioned well, and I changed some to bring players to certain areas of the map.  
+
+![Screenshot 2022-10-18 150609](https://user-images.githubusercontent.com/92752125/196533946-11adb969-f32f-4dce-9c12-89f6e646b005.png)
