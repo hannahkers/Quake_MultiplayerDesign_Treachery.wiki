@@ -15,3 +15,6 @@ Playtest 1! Check out the wiki page [Playtest 1](https://github.com/hannahkers/Q
 # Entry 5  
 I took the data from playtesting and edited the greybox. I added some architectural details and the level is now ready for lighting and textures!  
 Check out the greybox iteration [here](https://github.com/hannahkers/Quake_MultiplayerDesign/wiki/Greybox-Iteration)!
+
+# Entry 6  
+Playtest number 2! Players playtested my map and gave feedback. I will go over the results and make any changes I feel necessary, if no big changes are needed I will start texturing! 
