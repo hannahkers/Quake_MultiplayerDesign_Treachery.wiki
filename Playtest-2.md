@@ -8,5 +8,7 @@
 
 * Add 2 or 3 [data visualizationsLinks to an external site.](https://youtu.be/BKumQabw41Q) that professionally illustrate how data is trending. It's OK if you want to share something going the wrong way if you have something insightful to say about it.  
 
+* For the full results of playtest 2 check out this pdf! [Quake Deathmatch Map Playtest 2 Feedback](https://github.com/hannahkers/Quake_MultiplayerDesign/files/9814924/Hell.Manor.Deathmatch.Map.Playtest.1.Feedback.pdf)
+
 ## Future Plans
 * I plan to change a couple of the spawns and upgrade the nailgun to a super nailgun to entice players to explore more of the map. 
