@@ -18,3 +18,9 @@ Check out the greybox iteration [here](https://github.com/hannahkers/Quake_Multi
 
 # Entry 6  
 Playtest number 2! Players playtested my map and gave feedback. I will go over the results and make any changes I feel necessary, if no big changes are needed I will start texturing! 
+
+# Entry 7  
+Added textures! I think I changed the wall textures about a hundred times trying to find something that looked cohesive and felt like it got my theme across. After I textured, I added lighting details to really set the mood, during this I added a lot of torches because they fit in really well with my theme. During this process, I also changed the name of the map to "Treachery", I think this fits really well!  
+
+# Entry 8  
+Playtest 3! The final playtest! I am excited to take the data from this and finish the map! Check out the playtest results [here](https://github.com/hannahkers/Quake_MultiplayerDesign_Treachery/wiki/Playtest-3)!.
