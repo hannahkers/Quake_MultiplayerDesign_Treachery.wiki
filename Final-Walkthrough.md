@@ -11,4 +11,4 @@
 
 
 ## Final Walkthrough Video  
-[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=g75Ya50KWOc&t=26s)](https://www.youtube.com/watch?v=g75Ya50KWOc&t=26s)
+[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=g75Ya50KWOc&t)](https://www.youtube.com/watch?v=g75Ya50KWOc&t)
