@@ -1,4 +1,4 @@
-## Final Map!  
+## Play Now!  
 * Treachery is now finished and playable! To download and play head over to [releases](https://github.com/hannahkers/Quake_MultiplayerDesign_Treachery/releases).
 
 ## Images
@@ -8,5 +8,5 @@
 ![Screenshot (86)](https://user-images.githubusercontent.com/92752125/199142203-ed42f425-5b2e-40cb-80ba-306632e6a34e.png)  
 
 
-## Youtube Video  
- [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=_TAY-U9eACg)](https://youtu.be/_TAY-U9eACg)
+## Final Walkthrough Video  
+[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=_TAY-U9eACg)](https://youtu.be/_TAY-U9eACg)
